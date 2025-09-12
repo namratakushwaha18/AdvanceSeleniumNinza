@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-09-11T20:32:43 IST" name="Default suite" finished-at="2025-09-11T20:32:54 IST" duration-ms="10921">
+    <groups>
+    </groups>
+    <test started-at="2025-09-11T20:32:43 IST" name="Default test" finished-at="2025-09-11T20:32:54 IST" duration-ms="10921">
+      <class name="testng.DPexcel">
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:testng.DPexcel@55b0dcab]" started-at="2025-09-11T20:32:44 IST" name="login" data-provider="logindetails" finished-at="2025-09-11T20:32:50 IST" duration-ms="6155" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[Madhu]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[madhu12]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+        <test-method signature="login(java.lang.String,java.lang.String)[pri:0, instance:testng.DPexcel@55b0dcab]" started-at="2025-09-11T20:32:50 IST" name="login" data-provider="logindetails" finished-at="2025-09-11T20:32:54 IST" duration-ms="4250" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[tejaswini]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA[tejaswini123]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- login -->
+      </class> <!-- testng.DPexcel -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
